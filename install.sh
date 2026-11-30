@@ -5,7 +5,7 @@ set -Eeuo pipefail
 umask 077
 
 readonly INSTALLER_VERSION="2026.09.18.1"
-readonly DEFAULT_BASE_URL="https://raw.githubusercontent.com/swan4er/claude-code-remote/main"
+readonly DEFAULT_BASE_URL="https://raw.githubusercontent.com/girevpavel/claude-remote-1/main"
 readonly BASE_URL="${VIBECODER_BASE_URL:-$DEFAULT_BASE_URL}"
 readonly SSH_ALIAS="vibecoder"
 

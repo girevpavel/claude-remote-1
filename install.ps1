@@ -19,7 +19,7 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 
 $InstallerVersion = '2026.09.18.1'
-$DefaultBaseUrl = 'https://raw.githubusercontent.com/swan4er/claude-code-remote/main'
+$DefaultBaseUrl = 'https://raw.githubusercontent.com/girevpavel/claude-remote-1/main'
 $BaseUrl = if ($env:VIBECODER_BASE_URL) { $env:VIBECODER_BASE_URL.TrimEnd('/') } else { $DefaultBaseUrl }
 $SshAlias = 'vibecoder'
 $SshDir = Join-Path $HOME '.ssh'
@@ -27,6 +27,7 @@ $KeyPath = Join-Path $SshDir 'vibecoder_vps_ed25519'
 $PublicKeyPath = "$KeyPath.pub"
 $SshConfigPath = Join-Path $SshDir 'config'
 $TempBootstrap = $null
+
 
 function Write-Info([string]$Message) {
     Write-Host "`n$Message" -ForegroundColor Yellow
